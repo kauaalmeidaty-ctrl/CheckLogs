@@ -1,0 +1,9 @@
+CheckLog V8 - correção da Máquina de Ponto
+
+Correção aplicada:
+- removida a leitura de .info/serverTimeOffset;
+- o registro usa new Date() / Date.now() local;
+- elimina o erro "Invalid token in path" na etapa de sincronização;
+- mantém autenticação por e-mail/senha e gravação segura do ponto.
+
+As regras V7 já publicadas continuam compatíveis. Não é necessário fazer novo deploy das regras apenas por esta correção.

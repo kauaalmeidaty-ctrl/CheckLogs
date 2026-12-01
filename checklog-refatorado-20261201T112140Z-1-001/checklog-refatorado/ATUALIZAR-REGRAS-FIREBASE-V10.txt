@@ -1,0 +1,16 @@
+CheckLog V10 — correção de justificativas
+
+Esta versão altera database.rules.json.
+Publique as regras antes de testar o envio de solicitações:
+
+npx firebase-tools deploy --only database --project checklog-abb92
+
+A criação de justificativas agora valida principalmente:
+- usuário autenticado;
+- uid enviado igual ao auth.uid;
+- matrícula existente vinculada ao mesmo uid;
+- estrutura e formato dos campos;
+- registro de origem, quando informado, pertencente ao mesmo usuário.
+
+Nome, e-mail, setor, cargo e turno continuam sendo enviados e validados como texto,
+mas não precisam mais ser idênticos caractere por caractere ao cadastro para permitir a criação.
